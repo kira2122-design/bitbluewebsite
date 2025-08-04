@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://girijamhatre.com/sitemap.xml
+Sitemap: https://girijamhatre.com/shop.php?sitemap.xml
+Sitemap: https://girijamhatre.com/baindex.php?sitemap.xml

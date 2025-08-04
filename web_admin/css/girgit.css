@@ -1,0 +1,78 @@
+   /*.wrapper {padding-left: 15px; padding-right: 15px; margin: 0 auto; max-width: 1260px; } */
+   .row { height:auto !important;  }
+   .row:after {content: " "; display: block; clear: both; }
+   .col {float: left; padding-left: 15px; padding-right: 15px; min-height: 1px; }
+   .m1 {width: 8.333333333%; }
+   .m2 {width: 16.66666667%; }
+   .m3 {width: 25%; }
+   .m4 {width: 33.33333333%; }
+   .m5 {width: 41.66666667%; }
+   .m6 {width: 50%; }
+   .m7 {width: 58.33333333%; }
+   .m8 {width: 66.66666667%; }
+   .m9 {width: 75%; }
+   .m10 {width: 83.33333333%; }
+   .m11 {width: 91.66666667%; }
+   .m12 {width: 100%; }
+
+   .l4 {width: 33.33333333%; }
+   .l5 {width: 41.66666667%; }
+   .l6 {width: 50%; }
+   .l7 {width: 58.33333333%; }
+   .l8 {width: 66.66666667%; }
+   .font-weight100 {font-weight: 100; }
+   .small-caps {font-size: 14px; font-variant: small-caps; }
+   .full-width{width: 85%; height: 28px; }
+   #myModal{height:  400px; width: 100%; background-color: #ddd; margin-top: 50px; }
+
+   div.modal{position: fixed; top: 30PX; right: 0; bottom: 0; left: 0; z-index: 1050; overflow: hidden; outline: 0; display: block; background-color: rgba(0,0,0,.7); }
+   div.modal-content {position: fixed; top: 10%; width: 80%; margin: 2%; margin-left: 10%; border: 1px solid #ccc; box-shadow: 2px 2px 2px #000; padding: 20px; background-color: #fff; } #evt-img-prv-blk img {margin: 0px; padding: 2px;     border: 5px ridge #e1e1e1; }
+   .w30 { width: 32.2%; }
+
+   #left, #right {height: 80vh; overflow-y: auto; }
+   #left {margin-top: 14px; border-right: 2px solid #807d7d;}
+   #right {}
+   .gutterless {padding-left: 0; padding-right: 0; }
+   .event-box {margin-bottom: 1rem; border-bottom: 1px solid #ccc; }
+   .event-box:hover {cursor: pointer; }
+   .calendar {border: 1px solid #cd5c5c; }
+   .calendar .month {display: block; background: #cd5c5c; color: #fff; font-size: 1rem; }
+   .calendar .date {    font-size: 1.2rem; } 
+   .event-title {    font-size: 15px; font-weight: 100; padding-left: 0.5rem; margin-top: 0; margin-bottom: 0; color: #607d8b; }
+   .event-description {padding-left: 0.5rem; font-size: 16px; margin-top: 4px; text-align: left; }
+   .event-details-title {font-weight: 100; font-size: 3rem; }
+   .event-details-description {padding-bottom: 1.5rem; font-size: 1.7rem; font-weight: 100; }
+   .event-images .event-img {display: inline-block; padding: 0.2rem; max-width: 140px; border: 1px solid #ccc; }
+   .event-images img:hover {cursor: pointer; } 
+   .empty-event-details {    font-weight: 100; background: #f1f1f1; font-size: 1rem; text-align: center; padding: 5rem 3rem;}
+   .event-calendar {font-size: 1.6rem; color: #cd5c5c; } 
+   .image-slider-div {text-align: initial; }
+   .image-slides-container {padding-top: 1.5rem; }
+.btn-image-slider {height: 1.5rem; line-height: 1.5rem; color: #fff; /*background: #607D8B;*/ }
+.btn-image-slider:hover {background: #cd5c5c; color: #fff; } .image-slider-div {padding-bottom: 1rem; } /* Scrollbar styling */
+.scroll-good::-webkit-scrollbar-track {-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3); background-color: #646464; }
+.scroll-good::-webkit-scrollbar {width: 3px; background-color: #f1f1f1; }
+.scroll-good::-webkit-scrollbar-thumb {background-color: gray; }
+
+.hide-on-mobile {display: inherit; }
+@media screen and (max-width: 768px) {
+	.scroll-good::-webkit-scrollbar {width: 0px; }
+	.hide-on-mobile {display: none; }
+	.event-details-title {font-size: 2.2rem; border-bottom: 1px solid #f1f1f1; }
+	.modal-content {border-width: 0; padding: 1rem 0; }
+}
+
+@media screen and (min-width: 768px) {
+	[data-btn-type="go-back-to-events-btn"] {display: none; }
+}
+
+div.hideDiv { display: none;}
+section.event-details-block { text-align: left;}
+section.event-details-block img{margin-bottom: 10px; }
+/*section.event-details-block .col .event-heads span{color:#607d8b;}*/
+.event-heads{color:#607d8b; }
+.event-detail{ font-size: 16px; text-align: left; float: left;}
+.closeBtn{ float: right; font-size: 14px; margin-top: -10px;}
+.closeBtn:hover { color: red; font-weight: bold;}
+.left-form{border-right: 2px solid black; }
+.imgView {height: 500px; width: 600px; }

@@ -1,0 +1,2 @@
+[21-Mar-2025 01:30:33 UTC] PHP Warning:  require_once(../db.php): failed to open stream: No such file or directory in /home/y3c12ii6wtkb/public_html/girijamhatre.com/db/insert_contact.php on line 4
+[21-Mar-2025 01:30:33 UTC] PHP Fatal error:  require_once(): Failed opening required '../db.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/y3c12ii6wtkb/public_html/girijamhatre.com/db/insert_contact.php on line 4
